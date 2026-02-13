@@ -1,0 +1,16 @@
+AUTObot/
+  streamlit_app.py
+  requirements.txt
+  autobot.db           # será criado automaticamente
+  core/
+    db.py
+    auth.py
+    services.py
+  pages/
+    1_Admin_Usuarios.py
+    2_Globais_MarcaModelo.py
+    3_Lojas.py
+    4_Coordenacao_Atribuicoes.py
+    5_Pesquisas.py
+    6_Aprovacoes.py
+    7_Relatorios.py
